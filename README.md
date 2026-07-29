@@ -84,8 +84,8 @@ Merge the channels and convert the image back to BGR format.
 Display original color image, histogram, enhanced image, and enhanced histogram using a 2 × 2 grid.
 
 ## Program
-### Developed By: JEEVANANTHAM C
-### Register No: 212225240059
+### Developed By: JAIHARI S
+### Register No: 212225230109
 
 ### 1. Import the required libraries and read the grayscale image.
 
